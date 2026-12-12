@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Arpie AM</title><meta name="claude:search" content="Toko produk digital online dengan katalog aplikasi premium, pilihan paket, halaman pembayaran QRIS, dan pemesanan lewat WhatsApp. Bisa dipilih bahasa Indonesia atau English. Pemilik bisa mengubah katalog, gambar, dan info toko."><style id="css">
+:root{--bg:#e8efff;--card:#fff;--tx:#0f172a;--mut:#64748b;--pri:#2563eb;--tile:#eaf1ff;--line:#e2e8f0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--card:#162033;--tx:#e7ecf5;--mut:#94a3b8;--tile:#1e2b45;--line:#26344f}}
+:root[data-theme="dark"]{--bg:#0b1220;--card:#162033;--tx:#e7ecf5;--mut:#94a3b8;--tile:#1e2b45;--line:#26344f}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#root{max-width:520px;margin:0 auto;padding:14px 14px 96px}
+button{font:inherit;cursor:pointer;border:0;color:inherit}
+.hd{display:flex;align-items:center;gap:10px;margin-bottom:12px}.av{width:44px;height:44px;border-radius:50%;background:#111;color:#fff;display:grid;place-items:center;font-size:22px}
+.hd b{display:block;font-size:17px}.hd small{color:var(--mut)}.sp{flex:1}.ib{background:none;font-size:20px;padding:6px}
+.ban{display:block;width:100%;text-align:left;color:#fff;border-radius:20px;padding:18px;background:linear-gradient(135deg,#1d4ed8,#3b82f6);margin-bottom:12px}
+.ban h2{margin:0 0 4px;font-size:24px}.ban p{margin:0 0 22px;opacity:.9}.ban em{font-style:normal;font-weight:700;font-size:18px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.ch{display:block;text-decoration:none;color:#fff;border-radius:20px;padding:14px;min-height:112px}.ch b{display:block;font-size:17px}.ch span{font-size:13px;opacity:.85}
+.c1{background:#0f2744}.c2{background:#14b8a6}
+.rt{background:var(--card);border-radius:16px;padding:14px;margin-bottom:18px}
+h3{margin:0 0 10px;font-size:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pc{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.art{height:112px;display:grid;place-items:center;position:relative;background:var(--tile)}
+.art i{font-style:normal;width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:34px;color:#fff}
+.bd{position:absolute;left:8px;top:8px;background:#14b8a6;color:#fff;font-size:12px;font-weight:600;border-radius:99px;padding:2px 9px}
+.pi{padding:10px}.pi b{display:block}.pi small{color:var(--mut)}.pr{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;color:var(--mut)}.pr strong{font-size:17px;color:var(--tx)}
+.ob{display:block;width:100%;margin-top:8px;background:var(--pri);color:#fff;border-radius:12px;padding:10px;font-weight:700;text-align:center;text-decoration:none}
+.ft{text-align:center;color:var(--mut);font-size:12px;margin:22px 0}
+.nav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom,0px));width:min(492px,calc(100% - 28px));background:var(--card);border-radius:99px;display:flex;justify-content:space-around;padding:6px;box-shadow:0 4px 18px rgba(0,0,0,.15);z-index:5}
+.nav button{background:none;padding:10px 14px;border-radius:99px;color:var(--mut);font-weight:600}.nav .on{background:var(--pri);color:#fff}
+.box{background:var(--card);border-radius:16px;padding:16px;margin-bottom:12px;white-space:pre-line}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:20;overflow:auto}
+.pn{background:var(--bg);max-width:520px;margin:0 auto;min-height:100%;padding:calc(14px + env(safe-area-inset-top,0px)) 14px 40px}
+.pn label{display:block;font-size:12px;color:var(--mut);margin:10px 0 3px}
+.pn input,.pn textarea{width:100%;font:inherit;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--tx)}
+.pn textarea{min-height:90px}.pn h4{margin:20px 0 6px}
+.pp{background:var(--card);border-radius:14px;padding:10px;margin:10px 0}.pp .r{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.bt{background:var(--pri);color:#fff;border-radius:12px;padding:11px 16px;font-weight:700}.bt.g{background:var(--line);color:var(--tx)}.bt.d{background:#dc2626;color:#fff;padding:6px 12px;margin-top:8px}
+.bar{position:sticky;bottom:0;display:flex;gap:8px;padding:10px 0;background:var(--bg)}
+.msg{color:#dc2626;font-size:13px;margin-top:6px}.pn .bt{margin-top:8px}
+.two .ch{border:0;color:#fff}button.ch{text-align:left;width:100%;font:inherit}.lg{white-space:nowrap;color:var(--mut)}.lg button{background:none;font-size:13px;font-weight:700;color:var(--mut);padding:4px}.lg button.on{color:var(--pri)}.art img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ti img{width:100%;border-radius:12px;margin-top:8px}.nav button{padding:10px 8px;font-size:13px}
+.ch{border:0;color:#fff;text-align:left}.bk{background:none;color:var(--mut);font-weight:600;padding:6px 0;margin-bottom:8px}.ph2{display:flex;gap:14px;align-items:center;margin-bottom:16px}.art2{width:86px;height:86px;border-radius:20px;overflow:hidden;display:grid;place-items:center;background:var(--tile);flex:none}.art2 img,.art img.ph{width:100%;height:100%;object-fit:cover}.art img.ph{position:absolute;inset:0}.art2 i{font-style:normal;width:56px;height:56px;border-radius:14px;display:grid;place-items:center;font-size:30px;color:#fff}.ph2 h2{margin:0}.mut{color:var(--mut);font-size:13px}.pks{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}.pk{background:var(--card);border:2px solid transparent;border-radius:16px;padding:12px 16px;text-align:left;color:var(--tx)}.pk.on{border-color:#14b8a6;background:#d6f7f1;color:#0f172a}.fi{width:100%;font:inherit;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx)}.tot{display:flex;justify-content:space-between;align-items:center;background:#0f2744;color:#fff;border-radius:16px;padding:14px 16px;margin-top:16px}.tot b{font-size:22px}.tot small{opacity:.8}.box ul{margin:8px 0 0;padding-left:20px;white-space:normal}.pay{text-align:center;white-space:normal}.pay .top{display:flex;justify-content:space-between;align-items:center}.pill{background:#fde8c8;color:#b45309;font-weight:700;font-size:13px;border-radius:99px;padding:6px 12px}.pill.x{background:#fee2e2;color:#b91c1c}.qr{width:230px;max-width:100%;border-radius:16px;background:#fff;margin:6px auto;display:block;padding:8px}.nq{padding:50px 10px;color:#64748b;font-size:13px}.amt{font-size:34px;font-weight:800}.row{display:flex;justify-content:space-between;gap:10px;text-align:right;padding:8px 0}.row span{color:var(--mut);text-align:left}.btns{display:flex;gap:8px;justify-content:center;margin-top:12px;flex-wrap:wrap}a.bt{text-decoration:none;display:inline-block}.ol{display:block;width:100%;text-align:left}hr{border:0;border-top:1px dashed var(--line)}.chip{background:var(--tile);border-radius:99px;padding:7px 14px;font:inherit;font-size:13px;display:inline-block;margin:6px 0}.av{overflow:hidden}.av img{width:100%;height:100%;object-fit:cover}</style></head><body><div id="root"></div>
+<script type="application/json" id="data">{"name":"Arpie AM","owner":"Arpie","logo":"🛍️","wa":"6283189546361","bannerTitle":"Order via WhatsApp","bannerSub":"Chat admin, langsung diproses","bannerTag":"Pembayaran QRIS otomatis","ch1Title":"Preset Channel","ch1Sub":"Preset & info terbaru","ch1Url":"https://whatsapp.com/channel/0029Vb9YFTL0AgW4aRRN5e0S","ch2Title":"Testimoni","ch2Sub":"Bukti order dari pembeli","ch2Url":"https://t.me/","rating":"5,0","reviews":"0","footer":"Bayar dengan QRIS · GoPay, OVO, DANA, ShopeePay, m-banking","ordersInfo":"Untuk cek status pesanan, kirim bukti pembayaran ke admin lewat WhatsApp.","steps":["Pilih produk lalu tekan Order","Chat admin lewat WhatsApp","Bayar dengan QRIS atau e-wallet","Akun dikirim setelah pembayaran dikonfirmasi"],"products":[{"n":"Alight Motion 1 Tahun (Privat akun dari buyer)","p":2000,"s":0,"i":1,"e":"🎬","c":"#0f766e","img":"/_blob/3ebbe0bbc3f51475357b218e565494d8","d":["• Pakai email dari pembeli","• Premium dipasang di Alight Motion kamu sendiri (pakai email kamu)","• Project, Preset, & Data lama tetap aman","• Tidak dipakai bersama orang lain","• Tanpa Watermark","• Tanpa Iklan","• Semua efek & fitur premium terbuka","• Ekspor video kualitas tinggi","• Aktif 1 Tahun penuh","• Garansi full selama masa aktif"],"pk":[{"n":"1 Tahun Private","p":2000}]},{"n":"Alight Motion 1 Tahun (Sharing akun dari seller)","p":1000,"s":0,"i":1,"e":"🎬","c":"#111827","img":"/_blob/529abd953ed6a4113deefa8466ad4a43","d":["• Pakai email dari penjual","• Premium dipasang di Alight Motion penjual (pakai email penjual)","• Tanpa Watermark","• Tanpa Iklan","• Semua efek & fitur premium terbuka","• Ekspor video kualitas tinggi","• Aktif 1 Tahun penuh","• Garansi full selama masa aktif"],"pk":[{"n":"1 Tahun Sharing","p":1000}]}],"tests":[],"bannerTitle_en":"Order via WhatsApp","bannerSub_en":"Chat the admin, served right away","bannerTag_en":"Automatic QRIS payment","ch1Title_en":"Preset Channel","ch1Sub_en":"Presets & latest info","ch2Title_en":"Testimonials","ch2Sub_en":"Proof of orders from buyers","footer_en":"Pay with QRIS · GoPay, OVO, DANA, ShopeePay, mobile banking","ordersInfo_en":"To check your order status, send your payment proof to the admin on WhatsApp.","steps_en":["Pick a product and tap Order","Chat the admin on WhatsApp","Pay with QRIS or an e-wallet","Your account is sent once payment is confirmed"],"nums":[{"label":"Utama","num":"6283189546361"}],"waActive":0,"logoImg":"/_blob/20a4f3a0e1b977dc050e555143af0d16","bannerImg":"/_blob/137625f19eb60bc1f236b59006af0870","ch1Img":"/_blob/b4bd590fcfc0f74ab9bcd6052a6b4aed","ch2Img":"/_blob/2b1368afff2a734ca395e081e871df39","qris":"/_blob/7d3ab964746ea9e96f3214cbca4affe8","testiUrl":"https://t.me/","payMin":15}</script>
+<script id="app">
+const D=JSON.parse(document.getElementById('data').textContent);
+const root=document.getElementById('root');
+let st={view:'store',edit:false,can:false,draft:null,err:'',lang:'id',sel:0,pk:0,phone:'',perr:'',ord:null,ords:[]},A=null,AS=null;
+try{st.lang=localStorage.getItem('lang')||'id';const th=localStorage.getItem('theme');if(th)document.documentElement.dataset.theme=th;st.ords=JSON.parse(localStorage.getItem('ords')||'[]');st.phone=localStorage.getItem('phone')||''}catch(e){}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rp=n=>'Rp'+Number(n||0).toLocaleString('id-ID');
+const T={id:{by:'Operator',from:'mulai dari',sold:'terjual',inst:'⚡ Instan',order:'Order',rev:'ulasan pembeli',prod:'Produk',s:'🏪 Toko',o:'🛒 Pesanan',h:'❓ Cara order',oT:'Pesanan',hT:'Cara order',chk:'Cek lewat WhatsApp',w1:'Halo admin, saya mau order',w3:'Halo admin, saya mau cek pesanan',pick:'Pilih paket',desc:'Deskripsi produk',wan:'Nomor WhatsApp kamu',total:'Total',uc:'Kode unik Rp100–499 ditambahkan saat pembayaran.',scan:'Scan & bayar',payex:'Bayar tepat',copy:'Salin',left:'Sisa waktu',nr:'Jangan dibulatkan — kode unik {c} dipakai untuk mencocokkan pembayaranmu.',pd:'Produk',ord:'Dipesan',await:'Menunggu pembayaran',exp:'Kedaluwarsa',paid:'Saya sudah bayar',help:'Bantuan',bp:'Isi nomor WhatsApp yang valid.',noq:'QRIS belum diatur oleh toko',payb:'Bayar sekarang',payn:'Selesaikan pembayaran',noo:'Belum ada pesanan di perangkat ini.',wp:'Halo admin, saya sudah bayar pesanan',wh:'Halo admin, saya butuh bantuan untuk pesanan'},
+en:{by:'Operator',from:'from',sold:'sold',inst:'⚡ Instant',order:'Order',rev:'buyer reviews',prod:'Products',s:'🏪 Store',o:'🛒 Orders',h:'❓ How to order',oT:'Orders',hT:'How to order',chk:'Check via WhatsApp',w1:'Hello admin, I want to order',w3:'Hello admin, I want to check my order',pick:'Choose a package',desc:'Product description',wan:'Your WhatsApp number',total:'Total',uc:'A unique code of Rp100–499 is added at payment.',scan:'Scan & pay',payex:'Pay exactly',copy:'Copy',left:'Time left',nr:'Do not round it — the unique code {c} is used to detect your payment.',pd:'Product',ord:'Ordered',await:'Awaiting payment',exp:'Expired',paid:'I have paid',help:'Help',bp:'Enter a valid WhatsApp number.',noq:'QRIS not set up by the store yet',payb:'Pay now',payn:'Complete your payment',noo:'No orders on this device yet.',wp:'Hello admin, I have paid for order',wh:'Hello admin, I need help with order'}};
+const t=k=>T[st.lang][k];
+const g=k=>st.lang==='en'&&D[k+'_en']?D[k+'_en']:D[k];
+const steps=()=>st.lang==='en'&&D.steps_en&&D.steps_en.length?D.steps_en:D.steps;
+const im=u=>/^\/_blob\/[0-9a-f]+$/.test(u||'')?u:'';
+const num=()=>{const n=D.nums&&D.nums[D.waActive];return String((n&&n.num)||D.wa).replace(/\D/g,'')};
+const wa=m=>'https://wa.me/'+num()+'?text='+encodeURIComponent(m);
+const url=u=>/^https:\/\//.test(u)?u:'#';
+const pkl=p=>p.pk&&p.pk.length?p.pk:[{n:'Standar',p:p.p}];
+const minp=p=>Math.min(...pkl(p).map(x=>x.p));
+const bg=(u,o)=>im(u)?` style="background:linear-gradient(${o},${o}),url(${im(u)}) center/cover"`:'';
+const tile=p=>im(p.img)?`<img class="ph" src="${im(p.img)}" alt="">`:`<i style="background:${esc(p.c)}">${esc(p.e)}</i>`;
+const fmt=ms=>{const s=Math.max(0,Math.floor(ms/1000));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+function store(){
+ return `<div class="hd"><div class="av">${im(D.logoImg)?`<img src="${im(D.logoImg)}" alt="">`:esc(D.logo)}</div><div><b>${esc(D.name)}</b><small>${t('by')}: ${esc(D.owner)}</small></div><div class="sp"></div>
+ ${st.can?'<button class="ib" data-a="edit" title="Edit">✏️</button>':''}<span class="lg"><button data-a="lang" data-l="id" class="${st.lang==='id'?'on':''}">ID</button>|<button data-a="lang" data-l="en" class="${st.lang==='en'?'on':''}">EN</button></span><button class="ib" data-a="theme">🌓</button></div>
+ <a class="ban" href="${wa(t('w1'))}"${bg(D.bannerImg,'rgba(29,78,216,.7)')}><h2>${esc(g('bannerTitle'))}</h2><p>${esc(g('bannerSub'))}</p><em>${esc(g('bannerTag'))}</em></a>
+ <div class="two"><a class="ch c1" href="${url(D.ch1Url)}"${bg(D.ch1Img,'rgba(0,0,0,.45)')}><b>${esc(g('ch1Title'))}</b><span>${esc(g('ch1Sub'))}</span></a><a class="ch c2" href="${url(D.testiUrl)}"${bg(D.ch2Img,'rgba(0,0,0,.45)')}><b>${esc(g('ch2Title'))}</b><br><span>${esc(g('ch2Sub'))}</span></a></div>
+ <div class="rt">⭐ <b>${esc(D.rating)}</b> · ${esc(D.reviews)} ${t('rev')}</div>
+ <h3>${t('prod')}</h3><div class="grid">${D.products.map((p,i)=>`<div class="pc"><div class="art">${tile(p)}${p.i?`<span class="bd">${t('inst')}</span>`:''}</div><div class="pi"><b>${esc(p.n)}</b><small>${t('from')}</small><div class="pr"><strong>${rp(minp(p))}</strong><span>${esc(p.s)} ${t('sold')}</span></div><button class="ob" data-a="open" data-i="${i}">${t('order')}</button></div></div>`).join('')}</div>
+ <div class="ft">${esc(g('footer'))}</div>`}
+function prod(){const p=D.products[st.sel],k=pkl(p),c=k[st.pk]||k[0];
+ return `<button class="bk" data-a="v" data-v="store">‹ ${t('prod')}</button>
+ <div class="ph2"><div class="art2">${tile(p)}</div><div><h2>${esc(p.n)}</h2><div class="mut">⭐ ${esc(D.rating)} · ${esc(D.reviews)} ${t('rev')}</div></div></div>
+ <h3>① ${t('pick')}</h3><div class="pks">${k.map((x,j)=>`<button class="pk ${j===st.pk?'on':''}" data-a="pk" data-j="${j}"><b>${esc(x.n)}</b><br>${rp(x.p)}${p.i?`<br><small>${t('inst')}</small>`:''}</button>`).join('')}</div>
+ ${p.d&&p.d.length?`<div class="box"><b>${t('desc')}</b><ul>${p.d.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}
+ <h3>② ${t('wan')}</h3><input id="phn" class="fi" inputmode="tel" placeholder="0812xxxxxxxx" value="${esc(st.phone)}"><div class="msg">${esc(st.perr)}</div>
+ <div class="tot"><div><small>${t('total')}</small><br><b>${rp(c.p)}</b></div><button class="bt" data-a="buy">${t('order')}</button></div>${c.l?'':`<p class="ft">${t('uc')}</p>`}`}
+const xp=o=>!o.l&&Date.now()>o.exp;
+function pay(){const o=st.ord,x=xp(o),w=t('wp')+' '+o.id+': '+o.pn+' ('+o.kn+'), '+rp(o.total)+', WA '+o.ph;
+ return `<button class="bk" data-a="v" data-v="orders">‹ ${t('oT')}</button>
+ <div class="box pay"><div class="top"><span class="pill ${x?'x':''}">${x?t('exp'):t('await')}</span><small>${esc(o.id)}</small></div>${o.l?`<h2>${t('payn')}</h2><div class="amt">${rp(o.total)}</div><a class="bt" href="${url(o.l)}">${t('payb')}</a><hr>`:`<h2>${t('scan')}</h2>
+ ${im(D.qris)?`<img class="qr" src="${im(D.qris)}" alt="QRIS">`:`<div class="qr nq">${t('noq')}</div>`}
+ <p class="mut">${t('payex')}</p><div class="amt">${rp(o.total)}</div><button class="chip" data-a="copy">${t('copy')}</button>
+ <div><span class="chip">${t('left')} <b id="tl">${fmt(o.exp-Date.now())}</b></span></div><p class="mut">${esc(t('nr').replace('{c}',o.code))}</p><hr>`}
+ <div class="row"><span>${t('pd')}</span><b>${esc(o.pn)} · ${esc(o.kn)}</b></div><div class="row"><span>${t('total')}</span><b>${rp(o.total)}</b></div><div class="row"><span>${t('ord')}</span><b>${esc(new Date(o.at).toLocaleString(st.lang==='en'?'en-US':'id-ID'))}</b></div>
+ <div class="btns"><a class="bt" href="${wa(w)}">${t('paid')}</a><a class="bt g" href="${wa(t('wh')+' '+o.id)}">${t('help')}</a></div></div>`}
+const orders=()=>`<h3>${t('oT')}</h3>${st.ords.length?st.ords.map((o,i)=>`<button class="box ol" data-a="vo" data-i="${i}"><b>${esc(o.pn)}</b> · ${esc(o.kn)}<br><small>${esc(o.id)} · ${rp(o.total)} · ${xp(o)?t('exp'):t('await')}</small></button>`).join(''):`<div class="box">${t('noo')}</div>`}<div class="box">${esc(g('ordersInfo'))}</div><a class="ob" href="${wa(t('w3'))}">${t('chk')}</a>`;
+const how=()=>`<h3>${t('hT')}</h3>${steps().map((s,i)=>`<div class="box"><b>${i+1}.</b> ${esc(s)}</div>`).join('')}`;
+const F=[['name','Nama toko'],['owner','Nama operator'],['logo','Logo (emoji, dipakai jika tidak ada foto profil)'],['bannerTitle','Banner: judul',0,1],['bannerSub','Banner: subjudul',0,1],['bannerTag','Banner: teks bawah',0,1],['ch1Title','Kartu 1: judul',0,1],['ch1Sub','Kartu 1: keterangan',0,1],['ch1Url','Kartu 1: link (https://)'],['ch2Title','Kartu testimoni: judul',0,1],['ch2Sub','Kartu testimoni: keterangan',0,1],['testiUrl','Kartu testimoni: link (https://)'],['rating','Rating'],['reviews','Jumlah ulasan'],['footer','Teks footer',0,1],['ordersInfo','Info halaman Pesanan',1,1],['stepsText','Cara order (satu langkah per baris)',1,1]];
+const fld=(d,k,l,ta)=>`<label>${l}</label>${ta?`<textarea data-k="${k}">${esc(d[k])}</textarea>`:`<input data-k="${k}" value="${esc(d[k])}">`}`;
+const upf=(d,k,l)=>(AS?`<label>${l}</label><input type="file" accept="image/*" data-up="f.${k}">`:'')+(im(d[k])?`<button class="bt g" data-a="rmimg" data-w="f.${k}">Hapus: ${l}</button>`:'');
+const imgs=d=>`<h4>Gambar & pembayaran</h4>${upf(d,'logoImg','Foto profil')}${upf(d,'bannerImg','Gambar banner')}${upf(d,'ch1Img','Gambar kartu 1')}${upf(d,'ch2Img','Gambar kartu testimoni')}${upf(d,'qris','Gambar QRIS')}${fld(d,'payMin','Batas waktu bayar (menit)')}`;
+const numsPanel=d=>`<h4>Nomor WhatsApp</h4>${d.nums.map((x,i)=>`<div class="pp"><label><input type="radio" name="wa" style="width:auto" data-a="act" data-i="${i}" ${d.waActive===i?'checked':''}> Nomor aktif</label><label>Label</label><input data-k="nums.${i}.label" value="${esc(x.label)}"><label>Nomor (628xxx)</label><input data-k="nums.${i}.num" value="${esc(x.num)}">${d.nums.length>1?`<button class="bt d" data-a="deln" data-i="${i}">Hapus nomor</button>`:''}</div>`).join('')}<button class="bt g" data-a="addn">+ Tambah nomor</button>`;
+function panel(){const d=st.draft;
+ return `<div class="ov"><div class="pn"><h3>Edit toko</h3>${F.map(([k,l,ta,lo])=>fld(d,k,l,ta)+(lo?fld(d,k+'_en',l+' — English',ta):'')).join('')}${imgs(d)}${numsPanel(d)}
+ <h4>Katalog produk</h4>${d.products.map((p,i)=>`<div class="pp"><label>Nama</label><input data-k="products.${i}.n" value="${esc(p.n)}"><div class="r"><div><label>Harga (jika tanpa paket)</label><input type="number" data-k="products.${i}.p" value="${esc(p.p)}"></div><div><label>Terjual</label><input type="number" data-k="products.${i}.s" value="${esc(p.s)}"></div><div><label>Ikon (emoji)</label><input data-k="products.${i}.e" value="${esc(p.e)}"></div><div><label>Warna ikon</label><input type="color" data-k="products.${i}.c" value="${esc(p.c)}"></div></div><label>Paket (format: Nama | harga | link bayar opsional, satu per baris)</label><textarea data-k="products.${i}.pkText">${esc(p.pkText)}</textarea><label>Deskripsi (satu poin per baris)</label><textarea data-k="products.${i}.dText">${esc(p.dText)}</textarea>${upf(p,'img','Foto produk').replace('data-up="f.img"','data-up="p.'+i+'"').replace('data-w="f.img"','data-w="p.'+i+'"')}<label><input type="checkbox" style="width:auto" data-k="products.${i}.i" ${p.i?'checked':''}> Badge Instan</label><button class="bt d" data-a="del" data-i="${i}">Hapus produk</button></div>`).join('')}
+ <button class="bt g" data-a="add">+ Tambah produk</button><div class="msg">${esc(st.err)}</div>
+ <div class="bar"><button class="bt" data-a="save">Simpan</button><button class="bt g" data-a="cancel">Batal</button></div></div></div>`}
+function render(){const v={store,prod,pay,orders,how}[st.view](),ac=st.view==='prod'?'store':st.view==='pay'?'orders':st.view;
+ root.innerHTML=v+`<div class="nav">${[['store','s'],['orders','o'],['how','h']].map(([k,l])=>`<button data-a="v" data-v="${k}" class="${ac===k?'on':''}">${t(l)}</button>`).join('')}</div>`+(st.edit?panel():'')}
+function setP(o,path,v){const k=path.split('.');while(k.length>1)o=o[k.shift()];o[k[0]]=v}
+const setImg=(w,v)=>{const[k,i]=w.split('.');if(k==='f')st.draft[i]=v;else st.draft.products[+i].img=v};
+root.addEventListener('input',e=>{if(e.target.id==='phn'){st.phone=e.target.value;return}const k=e.target.dataset.k;if(k&&st.draft)setP(st.draft,k,e.target.type==='checkbox'?(e.target.checked?1:0):e.target.value)});
+root.addEventListener('change',async e=>{const w=e.target.dataset.up,f=e.target.files&&e.target.files[0];if(!w||!f||!AS)return;
+ if(!f.type.startsWith('image/')){st.err='File harus berupa gambar';render();return}
+ const up=async b=>{try{const r=await AS.upload(b);setImg(w,'/_blob/'+r.id);st.err=''}catch(x){st.err='Upload gagal: '+(x&&x.message||'coba lagi')}render()};
+ if(w==='f.qris'){e.target.value='';cropper(f,up);return}
+ await up(f)});
+function cropper(file,done){const img=new Image(),u=URL.createObjectURL(file);
+ img.onerror=()=>{URL.revokeObjectURL(u);done(file)};
+ img.onload=()=>{const W=img.naturalWidth,H=img.naturalHeight,m=Math.min(W,H),V={s:60,x:50,y:50};
+  const o=document.createElement('div');o.className='ov';o.style.zIndex=40;
+  o.innerHTML='<div class="pn"><h3>Crop QRIS</h3><p class="mut">Geser sampai kotak terang hanya berisi barcode (tanpa logo dan teks).</p><canvas style="width:100%;max-width:340px;display:block;margin:auto;border-radius:12px"></canvas><label>Ukuran kotak</label><input type="range" data-v="s" min="15" max="100" value="60"><label>Geser kiri–kanan</label><input type="range" data-v="x" min="0" max="100" value="50"><label>Geser atas–bawah</label><input type="range" data-v="y" min="0" max="100" value="50"><div class="bar"><button class="bt" data-o="ok">Pakai</button><button class="bt g" data-o="no">Batal</button></div></div>';
+  document.body.appendChild(o);
+  const cv=o.querySelector('canvas'),c=cv.getContext('2d'),k=360/W;cv.width=360;cv.height=Math.round(H*k);
+  const box=()=>{const z=V.s/100*m;return[(W-z)*V.x/100,(H-z)*V.y/100,z]};
+  const draw=()=>{const[sx,sy,z]=box();c.drawImage(img,0,0,cv.width,cv.height);c.fillStyle='rgba(0,0,0,.55)';c.beginPath();c.rect(0,0,cv.width,cv.height);c.rect(sx*k,sy*k,z*k,z*k);c.fill('evenodd');c.strokeStyle='#14b8a6';c.lineWidth=2;c.strokeRect(sx*k,sy*k,z*k,z*k)};
+  draw();
+  const close=()=>{URL.revokeObjectURL(u);o.remove()};
+  o.addEventListener('input',e=>{const v=e.target.dataset.v;if(v){V[v]=+e.target.value;draw()}});
+  o.addEventListener('click',e=>{const b=e.target.dataset.o;if(b==='no')close();if(b==='ok'){const[sx,sy,z]=box(),oc=document.createElement('canvas');oc.width=oc.height=Math.min(700,Math.round(z));oc.getContext('2d').drawImage(img,sx,sy,z,z,0,0,oc.width,oc.height);oc.toBlob(bl=>{close();if(bl)done(bl)},'image/png')}});
+ };img.src=u}
+const head=d=>'<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>'+esc(d.name)+'</title><meta name="claude:search" content="Toko produk digital online dengan katalog aplikasi premium, pilihan paket, halaman pembayaran QRIS, dan pemesanan lewat WhatsApp. Bisa dipilih bahasa Indonesia atau English. Pemilik bisa mengubah katalog, gambar, dan info toko.">';
+const build=d=>'<!DOCTYPE html>\n<html lang="id"><head>'+head(d)+'<style id="css">'+document.getElementById('css').textContent+'</style></head><body><div id="root"></div>\n<script type="application/json" id="data">'+JSON.stringify(d).replace(/</g,'\\u003c')+'<\/script>\n<script id="app">'+document.getElementById('app').textContent+'<\/script></body></html>';
+const split=s=>(s||'').split('\n').map(x=>x.trim()).filter(Boolean);
+const keep=()=>{try{localStorage.setItem('ords',JSON.stringify(st.ords.slice(0,20)));localStorage.setItem('phone',st.phone)}catch(e){}};
+root.addEventListener('click',async e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,d=st.draft;
+ if(a==='v'){st.view=b.dataset.v;render();scrollTo(0,0)}
+ else if(a==='lang'){st.lang=b.dataset.l;try{localStorage.setItem('lang',st.lang)}catch(x){}render()}
+ else if(a==='theme'){const r=document.documentElement,dk=getComputedStyle(r).getPropertyValue('--bg').trim()==='#0b1220';r.dataset.theme=dk?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(x){}}
+ else if(a==='open'){st.sel=+b.dataset.i;st.pk=0;st.perr='';st.view='prod';render();scrollTo(0,0)}
+ else if(a==='pk'){st.pk=+b.dataset.j;render()}
+ else if(a==='buy'){const p=D.products[st.sel],k=pkl(p),c=k[st.pk]||k[0],ph=st.phone.replace(/\D/g,'');
+  if(ph.length<9){st.perr=t('bp');render();return}
+  const lk=url(c.l)!=='#'?c.l:'',code=lk?0:100+Math.floor(Math.random()*400),now=Date.now(),hx=Array.from(crypto.getRandomValues(new Uint8Array(4))).map(x=>x.toString(16).padStart(2,'0')).join('').toUpperCase();
+  const o={id:'T'+new Date().toISOString().slice(2,10).replace(/-/g,'')+hx,pn:p.n,kn:c.n,code,total:c.p+code,ph,l:lk,at:now,exp:now+(Number(D.payMin)||15)*60000};
+  st.ords.unshift(o);st.ord=o;keep();st.view='pay';render();scrollTo(0,0)}
+ else if(a==='vo'){st.ord=st.ords[+b.dataset.i];st.view='pay';render();scrollTo(0,0)}
+ else if(a==='copy'){try{await navigator.clipboard.writeText(String(st.ord.total));b.textContent='✓'}catch(x){}}
+ else if(a==='edit'){st.draft=JSON.parse(JSON.stringify(D));const q=st.draft;q.stepsText=D.steps.join('\n');q.stepsText_en=(D.steps_en||[]).join('\n');q.products.forEach(p=>{p.dText=(p.d||[]).join('\n');p.pkText=(p.pk||[]).map(x=>x.n+' | '+x.p+(x.l?' | '+x.l:'')).join('\n')});st.err='';st.edit=true;render()}
+ else if(a==='cancel'){st.edit=false;st.draft=null;render()}
+ else if(a==='add'){d.products.push({n:'Produk baru',p:10000,s:0,i:1,e:'🎁',c:'#2563eb',dText:'',pkText:''});render()}
+ else if(a==='del'){d.products.splice(+b.dataset.i,1);render()}
+ else if(a==='act'){d.waActive=+b.dataset.i}
+ else if(a==='addn'){d.nums.push({label:'Nomor baru',num:''});render()}
+ else if(a==='deln'){const i=+b.dataset.i;d.nums.splice(i,1);if(d.waActive>=d.nums.length)d.waActive=0;else if(i<d.waActive)d.waActive--;render()}
+ else if(a==='rmimg'){setImg(b.dataset.w,'');render()}
+ else if(a==='save'){const o=JSON.parse(JSON.stringify(d));o.steps=split(o.stepsText);o.steps_en=split(o.stepsText_en);o.wa=(o.nums[o.waActive]||o.nums[0]).num;delete o.stepsText;delete o.stepsText_en;
+  o.products.forEach(p=>{p.p=Number(p.p)||0;p.s=Number(p.s)||0;p.d=split(p.dText);p.pk=split(p.pkText).map(l=>{const[x,y,z]=l.split('|'),r={n:(x||'').trim(),p:Number((y||'').replace(/\D/g,''))||0},w=(z||'').trim();if(/^https:\/\//.test(w))r.l=w;return r}).filter(x=>x.n&&x.p);delete p.dText;delete p.pkText});
+  try{b.disabled=true;await A.publish(build(o))}catch(x){st.err='Gagal menyimpan: '+(x&&x.message||x.code||'coba lagi');render()}}
+});
+setInterval(()=>{const el=document.getElementById('tl');if(!el||st.view!=='pay'||!st.ord)return;const r=st.ord.exp-Date.now();el.textContent=fmt(r);if(r<=0&&!st.ord.x){st.ord.x=1;render()}},1000);
+render();
+(async()=>{try{if(typeof claude==='undefined')return;const u=await claude.use('user');A=await claude.use('artifact');AS=await claude.use('assets');st.can=!!(A&&u&&await u.isOwner());if(st.can)render()}catch(e){}})();
+</script></body></html>
